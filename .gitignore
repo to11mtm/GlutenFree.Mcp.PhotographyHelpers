@@ -424,3 +424,38 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Never commit pictures, animations or working files made from them
+*.jpg
+*.jpeg
+*.png
+*.apng
+*.gif
+*.webp
+*.avif
+*.heic
+*.heif
+*.tif
+*.tiff
+*.bmp
+*.dng
+*.arw
+*.cr2
+*.cr3
+*.nef
+*.raf
+*.rw2
+*.orf
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.npz
+*.npy
+cam.csv
+meta.json

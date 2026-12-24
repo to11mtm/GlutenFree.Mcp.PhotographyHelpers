@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BurstImage.Core/BurstImage.Core.csproj" />
+    <Project Path="src/BurstImage.McpServer/BurstImage.McpServer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BurstImage.Tests/BurstImage.Tests.csproj" />
+  </Folder>
+</Solution>

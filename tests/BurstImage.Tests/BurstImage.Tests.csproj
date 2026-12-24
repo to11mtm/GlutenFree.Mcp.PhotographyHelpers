@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/BurstImage.Core/BurstImage.Core.csproj" />
+    <ProjectReference Include="../../src/BurstImage.McpServer/BurstImage.McpServer.csproj" />
+  </ItemGroup>
+</Project>
